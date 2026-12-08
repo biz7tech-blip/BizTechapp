@@ -1,0 +1,11 @@
+name = "biztech-ads"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+SUPABASE_URL = "https://pszegbhgaggjlkqmhkah.supabase.co"
+# Saytın yerləşdiyi ünvan(lar), vergüllə. Sondakı / olmasın.
+ALLOWED_ORIGINS = "https://biztech.pages.dev"
+
+# Eyni domen üçün (Cloudflare Pages ilə eyni sayt): aşağıdakını açın və öz domeninizi yazın
+# routes = [{ pattern = "sizinsayt.az/api/ads*", zone_name = "sizinsayt.az" }]
