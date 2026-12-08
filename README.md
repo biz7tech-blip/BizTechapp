@@ -1,4 +1,4 @@
-# BIZTECH
+# BIZTECd
 
 - `worker/`: Cloudflare Worker (elanlar, işlər, admin). Supabase cədvəlləri artıq qurulub (`supabase.sql`).
 - `site/index.html`: sayt (Cloudflare Pages).
